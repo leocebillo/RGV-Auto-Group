@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Used Car Inventory in Pharr, San Juan & McAllen, TX | RGV Auto Group</title>
+<meta name="description" content="Browse used cars, trucks and coupes at RGV Auto Group's lots in Pharr, San Juan and McAllen, TX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ribbon" data-i18n="ribbon">Website concept by LC Digital Studios. Listings marked "Sample" are for demonstration.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80"></a>
+    <nav id="mainnav">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="inventory.html" data-i18n="navCars" aria-current="page">Inventory</a>
+      <a href="financing.html" data-i18n="navFinance">Financing</a>
+      <a href="contact.html" data-i18n="navContact">Locations & contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="call" href="tel:+19563227403">📞 <span>(956) 322-7403</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainnav" data-i18n="menu">Menu</button>
+  </div>
+</header>
+<section class="page-hero">
+  <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=2000&q=75')"></div>
+  <div class="wrap">
+    
+    <h1 class="display" data-i18n="invTitle">Inventory</h1>
+    <p data-i18n="pInvSub">Every car from all three of our lots in one place.</p>
+  </div>
+</section>
+
+<main class="block inventory">
+  <div class="wrap inv-layout">
+    <form class="filters" id="filters" onsubmit="return false">
+      <h2 class="display" data-i18n="fTitle">Filter</h2>
+      <label><span data-i18n="fKey">Search</span><input type="search" name="q" data-i18n-ph="fKeyPh" placeholder="Make, model or VIN"></label>
+      <label><span data-i18n="sBody">Body type</span><select name="body"><option value="" data-i18n="any">Any</option><option value="sedan" data-i18n="sedan">Sedan</option><option value="coupe" data-i18n="coupe">Coupe</option><option value="truck" data-i18n="truck">Truck</option></select></label>
+      <label><span data-i18n="sMake">Make</span><select name="make"><option value="" data-i18n="any">Any</option><option>Ford</option><option>Honda</option><option>Toyota</option></select></label>
+      <label><span data-i18n="sLot">Lot</span><select name="lot"><option value="" data-i18n="anyLot">All lots</option><option value="pharr">Pharr</option><option value="sanjuan">San Juan</option><option value="mcallen">McAllen</option></select></label>
+      <label><span><span data-i18n="fPrice">Max price</span>: <output id="priceOut"></output></span><input type="range" name="price" min="5000" step="1000"></label>
+      <label><span><span data-i18n="fMiles">Max mileage</span>: <output id="milesOut"></output></span><input type="range" name="miles" min="20000" step="10000"></label>
+      <button class="btn btn-line dk" type="reset" data-i18n="fReset">Clear filters</button>
+    </form>
+    <div>
+      <div class="toolbar">
+        <span class="count" id="count" aria-live="polite"></span>
+        <label><span data-i18n="sortLbl">Sort</span>
+          <select id="sort"><option value="new" data-i18n="so1">Newest arrivals</option><option value="plh" data-i18n="so2">Price: low to high</option><option value="phl" data-i18n="so3">Price: high to low</option><option value="miles" data-i18n="so4">Lowest mileage</option></select>
+        </label>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80">
+    <span>© 2026 RGV Auto Group LLC</span>
+    <span><a href="#">Facebook</a> &nbsp; <a href="#">Instagram</a> &nbsp; <a href="#">TikTok</a></span>
+    <span data-i18n="madeBy">Website by LC Digital Studios</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locations & Contact | RGV Auto Group in Pharr, San Juan & McAllen</title>
+<meta name="description" content="Find RGV Auto Group's lots in Pharr, San Juan and McAllen, TX. Hours, directions, phone numbers and contact form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ribbon" data-i18n="ribbon">Website concept by LC Digital Studios. Listings marked "Sample" are for demonstration.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80"></a>
+    <nav id="mainnav">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="inventory.html" data-i18n="navCars">Inventory</a>
+      <a href="financing.html" data-i18n="navFinance">Financing</a>
+      <a href="contact.html" data-i18n="navContact" aria-current="page">Locations & contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="call" href="tel:+19563227403">📞 <span>(956) 322-7403</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainnav" data-i18n="menu">Menu</button>
+  </div>
+</header>
+<section class="page-hero">
+  <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=2000&q=75')"></div>
+  <div class="wrap">
+    
+    <h1 class="display" data-i18n="pConTitle">Locations & contact</h1>
+    <p data-i18n="pConSub">Three lots in Pharr, San Juan and McAllen. Call, text or stop by.</p>
+  </div>
+</section>
+
+<main>
+  <section class="block lots-sec">
+    <div class="wrap">
+      <div class="lot-layout">
+        <div class="lot-list" role="group" aria-label="Choose a lot">
+          <div class="lot active" data-lot="pharr">
+            <h3><button class="pick" type="button" aria-pressed="true">Pharr</button></h3><address>807 W U.S. Hwy 83, Pharr, TX 78577</address>
+            <span class="row"><a class="btn btn-blue" href="tel:+19563227403">(956) 322-7403</a><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=807+W+US+Hwy+83+Pharr+TX+78577" data-i18n="dir">Directions</a></span>
+          </div>
+          <div class="lot" data-lot="sanjuan">
+            <h3><button class="pick" type="button" aria-pressed="false">San Juan</button></h3><address>1003 N Raul Longoria Rd, San Juan, TX 78589</address>
+            <span class="row"><a class="btn btn-blue" href="tel:+19566835418">(956) 683-5418</a><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=1003+N+Raul+Longoria+Rd+San+Juan+TX+78589" data-i18n="dir">Directions</a></span>
+          </div>
+          <div class="lot" data-lot="mcallen">
+            <h3><button class="pick" type="button" aria-pressed="false">McAllen</button></h3><address>3101 S 23rd St, McAllen, TX 78501</address>
+            <span class="row"><a class="btn btn-blue" href="tel:+19564500460">(956) 450-0460</a><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=3101+S+23rd+St+McAllen+TX+78501" data-i18n="dir">Directions</a></span>
+          </div>
+        </div>
+        <div class="map"><iframe id="mapFrame" title="Map of the selected lot" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=807+W+US+Hwy+83,+Pharr,+TX+78577&output=embed"></iframe></div>
+      </div>
+      <div class="hours"><span><b data-i18n="monSat">Monday–Saturday</b> 9:00 AM – 6:30 PM</span><span><b data-i18n="sun">Sunday</b> <span data-i18n="closed">Closed</span></span></div>
+    </div>
+  </section>
+  <section class="block contact" id="ask">
+    <div class="wrap">
+      <div>
+        <h2 class="display" data-i18n="conTitle">Ask about a car</h2>
+        <p class="lede" data-i18n="conSub">Calling is fastest, and texting works too. Leave a message and we'll get back to you during business hours.</p>
+        <a class="big-phone display" href="tel:+19563227403">(956) 322-7403</a>
+        <p class="lede">rgvautogroup@outlook.com</p>
+      </div>
+      <form data-confirm>
+        <div class="two">
+          <label><span data-i18n="fName">Name</span><input required autocomplete="name"></label>
+          <label><span data-i18n="fPhone">Phone</span><input type="tel" required autocomplete="tel"></label>
+        </div>
+        <label><span data-i18n="fAbout">I'm asking about</span><select data-cars><option value="" data-i18n="fGeneral">Financing or a general question</option></select></label>
+        <label><span data-i18n="fMsg">Message</span><textarea></textarea></label>
+        <div class="consent"><label><input type="checkbox"> <span data-i18n="consent">Text me about my inquiry. Message and data rates may apply. Reply STOP to opt out.</span></label></div>
+        <button class="btn btn-blue" type="submit" data-i18n="fSend">Send message</button>
+        <div class="sent" role="status" data-i18n="fSent">Message sent. We'll call or text you back during business hours.</div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80">
+    <span>© 2026 RGV Auto Group LLC</span>
+    <span><a href="#">Facebook</a> &nbsp; <a href="#">Instagram</a> &nbsp; <a href="#">TikTok</a></span>
+    <span data-i18n="madeBy">Website by LC Digital Studios</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

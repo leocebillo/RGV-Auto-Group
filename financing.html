@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Financing for All Credit in the RGV | RGV Auto Group</title>
+<meta name="description" content="Get pre-approved for a used car in Pharr, San Juan or McAllen. Good credit, bad credit and first-time buyers welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ribbon" data-i18n="ribbon">Website concept by LC Digital Studios. Listings marked "Sample" are for demonstration.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80"></a>
+    <nav id="mainnav">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="inventory.html" data-i18n="navCars">Inventory</a>
+      <a href="financing.html" data-i18n="navFinance" aria-current="page">Financing</a>
+      <a href="contact.html" data-i18n="navContact">Locations & contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="call" href="tel:+19563227403">📞 <span>(956) 322-7403</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainnav" data-i18n="menu">Menu</button>
+  </div>
+</header>
+<section class="page-hero">
+  <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=2000&q=75')"></div>
+  <div class="wrap">
+    
+    <h1 class="display" data-i18n="pFinTitle">Financing</h1>
+    <p data-i18n="pFinSub">One application, several lenders, an answer usually the same day.</p>
+  </div>
+</section>
+
+<main>
+  <section class="block inventory" id="apply">
+    <div class="wrap apply-wrap">
+      <div>
+        <h2 class="display" style="font-size:clamp(40px,5vw,64px);margin-bottom:16px" data-i18n="finTitle">Financing for every kind of credit</h2>
+        <p class="lede" style="color:var(--muted)" data-i18n="finSub">We work with several lenders, so a low score or no credit history doesn't end the conversation. The application takes about five minutes and doesn't commit you to anything.</p>
+        <div class="finance-steps" style="background:var(--ink);color:#fff;border-radius:var(--r);padding:8px 26px 4px;margin-top:24px"><ol class="steps">
+        <li><div><h3 data-i18n="st1t">Apply online or at the lot</h3><p data-i18n="st1p">Tell us about your job, your income and your down payment.</p></div></li>
+        <li><div><h3 data-i18n="st2t">Get your approval</h3><p data-i18n="st2p">We send your application to our lenders and call you back with options, usually the same day.</p></div></li>
+        <li><div><h3 data-i18n="st3t">Pick your car and drive home</h3><p data-i18n="st3p">Choose a car that fits your approval, sign, and leave with your keys.</p></div></li>
+      </ol></div>
+      </div>
+      <form class="apply-form" data-confirm>
+        <h2 class="display" style="font-size:40px;margin-bottom:6px" data-i18n="aTitle">Credit application</h2>
+        <p style="color:var(--muted);margin:0 0 22px" data-i18n="aIntro">Takes about five minutes. We only use it to find you financing.</p>
+        <fieldset><legend data-i18n="aYou">About you</legend>
+          <div class="two"><label><span data-i18n="aFirst">First name</span><input required autocomplete="given-name"></label><label><span data-i18n="aLast">Last name</span><input required autocomplete="family-name"></label></div>
+          <div class="three"><label><span data-i18n="fPhone">Phone</span><input type="tel" required autocomplete="tel"></label><label><span data-i18n="aEmail">Email</span><input type="email" autocomplete="email"></label><label><span data-i18n="aZip">ZIP code</span><input inputmode="numeric" autocomplete="postal-code"></label></div>
+        </fieldset>
+        <fieldset><legend data-i18n="aWork">Work and income</legend>
+          <div class="two"><label><span data-i18n="aEmp">Employer</span><input></label><label><span data-i18n="aTime">Time at job</span><input></label></div>
+          <div class="two"><label><span data-i18n="aIncome">Monthly income</span><input inputmode="numeric"></label><label><span data-i18n="aDown">Down payment</span><input inputmode="numeric"></label></div>
+        </fieldset>
+        <fieldset><legend data-i18n="aCar">The car</legend>
+          <label><span data-i18n="aWant">Car you're interested in</span><select data-cars><option value="" data-i18n="aAny">Not sure yet</option></select></label>
+          <label><span data-i18n="aCredit">How would you describe your credit?</span><select><option data-i18n="cr1">Good</option><option data-i18n="cr2">Fair</option><option data-i18n="cr3">Rebuilding</option><option data-i18n="cr4">No credit history</option></select></label>
+        </fieldset>
+        <p class="secure" data-i18n="aSecure">In the finished site, sensitive details like your Social Security number are collected on the lender's secure form, not here.</p>
+        <div class="consent"><label><input type="checkbox"> <span data-i18n="consent">Text me about my inquiry. Message and data rates may apply. Reply STOP to opt out.</span></label></div>
+        <button class="btn btn-blue" type="submit" style="width:100%;margin-top:14px" data-i18n="aSend">Submit application</button>
+        <div class="sent" role="status" style="margin-top:12px" data-i18n="aSent">Application sent. We'll call you with your options, usually the same day.</div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80">
+    <span>© 2026 RGV Auto Group LLC</span>
+    <span><a href="#">Facebook</a> &nbsp; <a href="#">Instagram</a> &nbsp; <a href="#">TikTok</a></span>
+    <span data-i18n="madeBy">Website by LC Digital Studios</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RGV Auto Group | Used Cars in Pharr, San Juan & McAllen, TX</title>
+<meta name="description" content="Used cars in Pharr, San Juan and McAllen, TX. Financing for good credit, bad credit and first-time buyers. Se habla español.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ribbon" data-i18n="ribbon">Website concept by LC Digital Studios. Listings marked "Sample" are for demonstration.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80"></a>
+    <nav id="mainnav">
+      <a href="index.html" data-i18n="navHome" aria-current="page">Home</a>
+      <a href="inventory.html" data-i18n="navCars">Inventory</a>
+      <a href="financing.html" data-i18n="navFinance">Financing</a>
+      <a href="contact.html" data-i18n="navContact">Locations & contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="call" href="tel:+19563227403">📞 <span>(956) 322-7403</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainnav" data-i18n="menu">Menu</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="bg" role="img" aria-label="Silver sports car in a dark garage"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 class="display"><span data-i18n="h1a">Your next ride</span><span data-i18n="h1b">is right off 83</span></h1>
+        <p class="lede" data-i18n="heroLede">Three lots across the Valley and one quick application. Good credit, bad credit or first time buying, we'll find you a car that fits your budget.</p>
+        <ul class="chips">
+          <li data-i18n="c1">First-time buyers</li><li data-i18n="c2">Rebuilding credit</li><li data-i18n="c3">No credit history</li><li data-i18n="c4">Se habla español</li>
+        </ul>
+        <div class="ctas">
+          <a class="btn btn-blue" href="inventory.html" data-i18n="ctaShop">See inventory</a>
+          <a class="btn btn-line" href="financing.html#apply" data-i18n="ctaApply">Get pre-approved</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tiles">
+    <a class="tile" href="inventory.html"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=900&q=75" alt=""><span data-i18n="t1">Browse inventory<small data-i18n="t1s">Every car, all three lots</small></span></a>
+    <a class="tile" href="financing.html"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=900&q=75" alt=""><span data-i18n="t2">Financing<small data-i18n="t2s">All credit welcome</small></span></a>
+    <a class="tile" href="contact.html#ask"><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=900&q=75" alt=""><span data-i18n="t3">Schedule a test drive<small data-i18n="t3s">Call, text or book online</small></span></a>
+    <a class="tile" href="contact.html"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=900&q=75" alt=""><span data-i18n="t4">Locations<small>Pharr, San Juan, McAllen</small></span></a>
+  </div>
+
+  <div class="search-band">
+    <div class="wrap">
+      <h2 class="display" data-i18n="qs">Quick search</h2>
+      <form class="search" id="quickSearch">
+        <label><span data-i18n="sBody">Body type</span><select name="body"><option value="" data-i18n="any">Any</option><option value="sedan" data-i18n="sedan">Sedan</option><option value="coupe" data-i18n="coupe">Coupe</option><option value="truck" data-i18n="truck">Truck</option></select></label>
+        <label><span data-i18n="sMake">Make</span><select name="make"><option value="" data-i18n="any">Any</option><option>Ford</option><option>Honda</option><option>Toyota</option></select></label>
+        <label><span data-i18n="sLot">Lot</span><select name="lot"><option value="" data-i18n="anyLot">All lots</option><option value="pharr">Pharr</option><option value="sanjuan">San Juan</option><option value="mcallen">McAllen</option></select></label>
+        <button class="btn btn-blue" type="submit" data-i18n="sGo">Search cars</button>
+      </form>
+    </div>
+  </div>
+
+  <section class="block inventory">
+    <div class="wrap">
+      <div class="sec-head"><div>
+        <h2 class="display" data-i18n="featTitle">Just arrived</h2>
+        <p data-i18n="featSub">A few of the cars on our lots this week.</p>
+      </div></div>
+      <div class="grid" id="featured"></div>
+      <div class="teaser-row"><a class="btn btn-blue" href="inventory.html" data-i18n="seeAll">See all inventory</a></div>
+    </div>
+  </section>
+
+  <section class="finance">
+    <div class="photo" role="img" aria-label="Pickup truck parked outdoors"></div>
+    <div class="copy">
+      <h2 class="display" data-i18n="finTitle">Financing for every kind of credit</h2>
+      <p class="lede" data-i18n="finSub">We work with several lenders, so a low score or no credit history doesn't end the conversation. The application takes about five minutes and doesn't commit you to anything.</p>
+      <ol class="steps">
+        <li><div><h3 data-i18n="st1t">Apply online or at the lot</h3><p data-i18n="st1p">Tell us about your job, your income and your down payment.</p></div></li>
+        <li><div><h3 data-i18n="st2t">Get your approval</h3><p data-i18n="st2p">We send your application to our lenders and call you back with options, usually the same day.</p></div></li>
+        <li><div><h3 data-i18n="st3t">Pick your car and drive home</h3><p data-i18n="st3p">Choose a car that fits your approval, sign, and leave with your keys.</p></div></li>
+      </ol>
+      <a class="btn btn-blue" href="financing.html#apply" data-i18n="finCta">Start my application</a>
+    </div>
+  </section>
+
+  <section class="block lots-sec">
+    <div class="wrap">
+      <div class="sec-head"><div>
+        <h2 class="display" data-i18n="lotTitle">Three lots in the Valley</h2>
+        <p data-i18n="lotSub">Pick the closest one. We can bring any car to the lot that works for you.</p>
+      </div><a class="btn btn-line" href="contact.html" data-i18n="lotsAll">See map and hours</a></div>
+      <div class="lots-mini">
+          <div class="lot" data-lot="pharr">
+            <h3><button class="pick" type="button" aria-pressed="false">Pharr</button></h3><address>807 W U.S. Hwy 83, Pharr, TX 78577</address>
+            <span class="row"><a class="btn btn-blue" href="tel:+19563227403">(956) 322-7403</a><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=807+W+US+Hwy+83+Pharr+TX+78577" data-i18n="dir">Directions</a></span>
+          </div>
+          <div class="lot" data-lot="sanjuan">
+            <h3><button class="pick" type="button" aria-pressed="false">San Juan</button></h3><address>1003 N Raul Longoria Rd, San Juan, TX 78589</address>
+            <span class="row"><a class="btn btn-blue" href="tel:+19566835418">(956) 683-5418</a><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=1003+N+Raul+Longoria+Rd+San+Juan+TX+78589" data-i18n="dir">Directions</a></span>
+          </div>
+          <div class="lot" data-lot="mcallen">
+            <h3><button class="pick" type="button" aria-pressed="false">McAllen</button></h3><address>3101 S 23rd St, McAllen, TX 78501</address>
+            <span class="row"><a class="btn btn-blue" href="tel:+19564500460">(956) 450-0460</a><a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=3101+S+23rd+St+McAllen+TX+78501" data-i18n="dir">Directions</a></span>
+          </div>
+      </div>
+      <div class="hours"><span><b data-i18n="monSat">Monday–Saturday</b> 9:00 AM – 6:30 PM</span><span><b data-i18n="sun">Sunday</b> <span data-i18n="closed">Closed</span></span></div>
+      <div class="reviews"><b data-i18n="revTitle">Google reviews go here</b><span data-i18n="revSub">In the finished site, this shows your real Google reviews from all three lots and updates on its own.</span></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80">
+    <span>© 2026 RGV Auto Group LLC</span>
+    <span><a href="#">Facebook</a> &nbsp; <a href="#">Instagram</a> &nbsp; <a href="#">TikTok</a></span>
+    <span data-i18n="madeBy">Website by LC Digital Studios</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

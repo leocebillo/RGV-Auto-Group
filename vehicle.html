@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle details | RGV Auto Group</title>
+<meta name="description" content="Vehicle details, specs and payment estimate at RGV Auto Group.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ribbon" data-i18n="ribbon">Website concept by LC Digital Studios. Listings marked "Sample" are for demonstration.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80"></a>
+    <nav id="mainnav">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="inventory.html" data-i18n="navCars" aria-current="page">Inventory</a>
+      <a href="financing.html" data-i18n="navFinance">Financing</a>
+      <a href="contact.html" data-i18n="navContact">Locations & contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="call" href="tel:+19563227403">📞 <span>(956) 322-7403</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainnav" data-i18n="menu">Menu</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=2000&q=75')"></div>
+  <div class="wrap">
+    <p class="crumbs"><a href="inventory.html" data-i18n="back">Back to inventory</a> / <span id="crumbCar"></span></p>
+    <h1 class="display" id="vTitle">Vehicle</h1>
+    <p id="vTrim"></p>
+  </div>
+</section>
+<main class="block inventory">
+  <div class="wrap">
+    <div class="vdp" id="vdp">
+      <div>
+        <div class="photo nophoto" id="vPhoto"></div>
+        <dl class="spec-table" id="vSpecs"></dl>
+        <div hidden><span data-i18n="dt1">Mileage</span><span data-i18n="dt2">Engine</span><span data-i18n="dt3">Drivetrain</span><span data-i18n="dt4">Transmission</span><span data-i18n="dt5">Fuel economy</span><span data-i18n="dt6">Doors</span><span data-i18n="dt7">Lot</span><span data-i18n="dt8">Stock number</span></div>
+        <div class="equip"><h3 data-i18n="equipT">Equipment</h3><ul id="vEquip"></ul></div>
+      </div>
+      <aside class="side">
+        <span class="sample" id="vSample" style="position:static;display:inline-block" data-i18n="sampleTag">Sample listing</span>
+        <div class="bigprice display" id="vPrice"></div>
+        <a class="btn btn-blue" id="vHold" href="contact.html#ask" data-i18n="holdCta">Hold for a test drive</a>
+        <a class="btn btn-line dk" id="vApply" href="financing.html#apply" data-i18n="applyCta">Get pre-approved for this car</a>
+        <a class="btn btn-line dk" id="vCall" href="tel:+19563227403" data-i18n="callCta">Call the lot</a>
+        <form class="calc" id="calc" oninput="return false">
+          <h3 data-i18n="calcT">Payment calculator</h3>
+          <div class="fields">
+            <label><span data-i18n="cPrice">Vehicle price</span><input name="price" type="number" min="0" step="100" inputmode="numeric"></label>
+            <label><span data-i18n="cDown">Down payment</span><input name="down" type="number" min="0" step="100" value="2000" inputmode="numeric"></label>
+            <label><span data-i18n="cTerm">Term</span><select name="term"><option value="36">36</option><option value="48">48</option><option value="60" selected>60</option><option value="72">72</option></select></label>
+            <label><span data-i18n="cApr">APR %</span><input name="apr" type="number" min="0" step="0.1" value="12.9" inputmode="decimal"></label>
+          </div>
+          <div class="result"><span data-i18n="cEst">Estimated monthly payment</span><b id="calcOut">—</b></div>
+          <p class="fine" data-i18n="cFine">Estimate only. Doesn't include tax, title, registration or insurance. Your actual payment depends on your approval.</p>
+        </form>
+      </aside>
+    </div>
+    <div class="notfound" id="notfound" hidden>
+      <h2 class="display" data-i18n="nfT">We couldn't find that car</h2>
+      <p data-i18n="nfP">It may have sold already. Take a look at what's on the lot now.</p>
+      <a class="btn btn-blue" href="inventory.html" data-i18n="seeAll">See all inventory</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="https://dcdws.blob.core.windows.net/dws-29009436-105351-media/sites/105351/2026/01/cropped-Logo-210-x-80-px-2026-01-20T154944.908.png" alt="RGV Auto Group LLC" width="101" height="80">
+    <span>© 2026 RGV Auto Group LLC</span>
+    <span><a href="#">Facebook</a> &nbsp; <a href="#">Instagram</a> &nbsp; <a href="#">TikTok</a></span>
+    <span data-i18n="madeBy">Website by LC Digital Studios</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
