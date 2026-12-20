@@ -6,7 +6,7 @@
   "storage": {
     "rules": "storage.rules"
   }
-  const firebaseConfig = {
+  { const firebaseConfig = {
   apiKey: "AIzaSyAdKdFoQk6IfAHlMNx3JR-tWCvTnrYoKS8",
   authDomain: "rgv-auto-group-aa82a.firebaseapp.com",
   projectId: "rgv-auto-group-aa82a",
