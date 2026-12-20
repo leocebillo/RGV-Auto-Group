@@ -1,0 +1,25 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() { return request.auth != null; }
+    function memberPath(tenantId) {
+      return /databases/(default)/documents/tenants/$(tenantId)/members/$(request.auth.uid);
+    }
+    function isMember(tenantId) {
+      return signedIn() && firestore.exists(memberPath(tenantId))
+        && firestore.get(memberPath(tenantId)).data.active == true;
+    }
+    function canManageInventory(tenantId) {
+      return isMember(tenantId)
+        && firestore.get(memberPath(tenantId)).data.role in ['owner', 'manager', 'inventory'];
+    }
+    match /tenants/{tenantId}/vehicles/{vehicleId}/{fileName} {
+      // Vehicle photos are intended for public inventory pages; writes remain staff-only.
+      allow read: if true;
+      allow create, update: if canManageInventory(tenantId)
+        && request.resource.size <= 10 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*');
+      allow delete: if canManageInventory(tenantId);
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lc-digital-studios-client-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reusable white-label business platform \u2014 first client: RGV Auto Group",
+  "scripts": {
+    "serve": "python -m http.server 4173",
+    "firebase:deploy:rules": "firebase deploy --only firestore:rules,storage",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "firebase-tools": "^14.0.0"
+  },
+  "type": "module"
+}
