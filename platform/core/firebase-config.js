@@ -5,12 +5,12 @@
  * project. Leave apiKey blank to run the local presentation demo.
  */
 export const firebaseConfig = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyAdKdFoQk6IfAHlMNx3JR-tWCvTnrYoKS8",
+  authDomain: "rgv-auto-group-aa82a.firebaseapp.com",
+  projectId: "rgv-auto-group-aa82a",
+  storageBucket: "rgv-auto-group-aa82a.firebasestorage.app",
+  messagingSenderId: "953823747548",
+  appId: "1:953823747548:web:4a24463080ef178ab8c319"
 };
 
 export const firebaseIsConfigured = Boolean(
